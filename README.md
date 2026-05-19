@@ -75,10 +75,14 @@ La salida del benchmark crea:
 - `benchmark_results.md`
 
 ## Capturas de evidenicia del funcionamiento del programa
+<img width="921" height="549" alt="image" src="https://github.com/user-attachments/assets/1247d599-72e4-437f-9b6f-307e78c4ee03" />
 
+<img width="921" height="303" alt="image" src="https://github.com/user-attachments/assets/f98345f5-aabd-4b31-a66a-65ec9104d003" />
 
 ## benchmark
+<img width="921" height="742" alt="image" src="https://github.com/user-attachments/assets/698d878e-6d33-4583-815b-a86e20204c56" />
 
+<img width="921" height="337" alt="image" src="https://github.com/user-attachments/assets/b2fb858d-4719-4d54-bd70-39e0b1105857" />
 
 ## Notas tecnicas
 
