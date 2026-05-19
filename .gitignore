@@ -1,0 +1,7 @@
+cat > .gitignore <<'EOF'
+editor_r3
+*.o
+*.r3c
+benchmark_plano.txt
+benchmark_*.*
+EOF
